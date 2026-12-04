@@ -1,1 +1,32 @@
+# HRH theme: black, grey and white with a purple accent, shared by the log-in pages and the HR workspace (app/theme.py)
+[theme]
+base = "dark"
+primaryColor = "#A78BFA"
+backgroundColor = "#0A0A0B"
+secondaryBackgroundColor = "#111113"
+textColor = "#F4F4F5"
+linkColor = "#A78BFA"
+borderColor = "rgba(244,244,245,0.10)"
+showWidgetBorder = true
+baseRadius = "14px"
+font = "Inter:https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&display=swap"
+headingFont = "Inter Tight:https://fonts.googleapis.com/css2?family=Inter+Tight:wght@400;500;600&display=swap"
+codeFont = "IBM Plex Mono:https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&display=swap"
+
+[theme.sidebar]
+backgroundColor = "#111113"
+secondaryBackgroundColor = "#18181B"
+textColor = "#F4F4F5"
+primaryColor = "#A78BFA"
+borderColor = "rgba(244,244,245,0.10)"
+
+[server]
+enableStaticServing = true
+
+[client]
+toolbarMode = "minimal"
+showSidebarNavigation = false
+
+[browser]
+gatherUsageStats = false
 
