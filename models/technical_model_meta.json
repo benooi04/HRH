@@ -1,0 +1,33 @@
+{
+  "selected_model": "XGBoost (tuned)",
+  "features": [
+    "skill_overlap",
+    "skill_coverage",
+    "cv_skill_precision",
+    "skill_jaccard",
+    "n_cv_skills",
+    "n_job_skills",
+    "text_similarity",
+    "lsa_similarity",
+    "cv_share_in_job_domain",
+    "overlap_data",
+    "overlap_devops",
+    "overlap_frontend",
+    "overlap_python",
+    "overlap_qa",
+    "overlap_general"
+  ],
+  "target": "role_match (external Djinni categories)",
+  "test_metrics": {
+    "Accuracy": 0.8328,
+    "Precision": 0.8281,
+    "Recall": 0.84,
+    "F1": 0.834,
+    "Macro-F1": 0.8328,
+    "ROC-AUC": 0.9112,
+    "PR-AUC": 0.9093,
+    "nDCG@3 (role match)": 0.9019,
+    "nDCG@3 (HR rubric)": 0.7832
+  },
+  "technical_score": "0.5*fit_probability + 0.3*min(skill_coverage/0.5,1) + 0.2*experience_fit"
+}
