@@ -1,0 +1,200 @@
+<nav class="nav" aria-label="Main">
+  <div class="nav-l">
+    <a class="logo" href="#film" aria-label="HRH home">HRH</a>
+    <button class="pill" id="menuBtn" aria-expanded="false" aria-controls="menu"><span class="burger"><i></i><i></i></span>Menu</button>
+  </div>
+  <div class="nav-r">
+    <span class="note">Demo data only</span>
+    <a class="pill" href="login">Login</a>
+    {{NAV_CTA}}
+  </div>
+</nav>
+<div class="menu" id="menu">
+  <a href="#features">Features</a><a href="#film">How it works</a><a href="#why">Why HRH</a><a href="login">Login</a><a href="signup">Create an HR Account</a>
+</div>
+
+<main>
+<section id="film" aria-label="Introduction and how HRH is used">
+  <div class="stage" id="stage">
+
+    <!-- HERO: creator + ring of HRH cards -->
+    <div class="layer space" id="space">
+      <div class="world" id="world">
+        <div class="portrait" id="portrait"><img id="pimg" src="app/static/img/landing/ooi_cut.webp" alt="Ooi Dun Tzi, creator of HRH" width="1002" height="974"></div>
+        <div class="ring" id="ring"></div>
+      </div>
+    </div>
+
+    <!-- SCENE 2: at the laptop -->
+    <div class="layer s2" id="s2">
+      <div class="p2" id="p2"><img src="app/static/img/landing/ooi_cut.webp" alt="" width="1002" height="974"></div>
+      <div class="s2-shade" id="shade"></div>
+      <div class="screen-light" id="slight"></div>
+      <div class="laptop-wrap" id="lw">
+        <div class="laptop" id="laptop">
+          <div class="lid"><div class="screen" id="screen">
+            <img class="sv on" data-v="1" src="app/static/img/landing/step1_position.webp?v=2" alt="The position form: job description, detected skills, must-haves and weighting (demo data)" width="2160" height="1350" decoding="async"><img class="sv" data-v="2" src="app/static/img/landing/step2_upload.webp?v=2" alt="Upload resumes: the extracted details of a resume, ready for HR to check (demo data)" width="2160" height="1350" decoding="async"><img class="sv" data-v="3" src="app/static/img/landing/step3_analysis.webp?v=2" alt="Resume and technical analysis of a candidate against the position (demo data)" width="2160" height="1350" decoding="async"><img class="sv" data-v="4" src="app/static/img/landing/step4_personality.webp?v=2" alt="Personality and role: Big Five percentiles against the role targets (demo data)" width="2160" height="1350" decoding="async"><img class="sv" data-v="5" src="app/static/img/landing/step5_ranking.webp?v=2" alt="Rankings and results for the position, with bands (demo data)" width="2160" height="1350" decoding="async">
+          </div></div>
+          <div class="hinge"></div><div class="base"></div><div class="floor"></div>
+        </div>
+      </div>
+      <div id="pops"></div>
+    </div>
+
+    <img id="zoomShot" class="zoomshot" alt="" aria-hidden="true" decoding="async">
+    <canvas id="fx" class="layer" aria-hidden="true"></canvas>
+
+    <!-- text overlays -->
+    <div class="hero-copy" id="heroCopy">
+      <div class="roles mono" aria-label="Supported IT roles"><div class="roles-track">
+        <span>Python Developer</span><span>Front-end / JavaScript</span><span>QA Engineer</span><span>DevOps Engineer</span><span>Data Scientist</span>
+        <span aria-hidden="true">Python Developer</span><span aria-hidden="true">Front-end / JavaScript</span><span aria-hidden="true">QA Engineer</span><span aria-hidden="true">DevOps Engineer</span><span aria-hidden="true">Data Scientist</span>
+      </div></div>
+      <h1>Hi, I'm Ooi Dun Tzi.<br>I built HRH to help recruiters hire with clear reasons.</h1>
+      <p>Explainable decision support for IT recruitment.</p>
+      <div class="who mono">Final Year Project · APU · 2026</div>
+    </div>
+    <div class="mark" id="mark"><h2>HRH</h2>{{MARK_CTA}}</div>
+
+    <div class="steps" id="steps">
+      <div class="idx" id="idx"><span class="on">Step 01</span><span>02</span><span>03</span><span>04</span><span>05</span></div>
+      <div class="stxt">
+        <div class="st on" data-s="1"><h3>Create a job posting.</h3><p>Describe the role and pick the IT role template. HRH detects the required skills automatically.</p></div>
+        <div class="st" data-s="2"><h3>Upload candidate resumes.</h3><p>Upload in bulk (PDF / Word / text), confirm the scan, and check the extracted details before scoring.</p></div>
+        <div class="st" data-s="3"><h3>Analyse candidate information.</h3><p>Each resume is matched against the position, with the reasons shown.</p></div>
+        <div class="st" data-s="4"><h3>Complete personality assessment.</h3><p>Candidates answer 50 short Big Five statements from a link HR shares, or on site, and can save and continue later.</p></div>
+        <div class="st" data-s="5"><h3>Review rankings and explanations.</h3><p>Compare candidates, read the evidence and record your decision.</p></div>
+      </div>
+    </div>
+    <div class="dim" id="dim"></div>
+    <div class="nothing" id="nothing">Nothing is decided<br>automatically.</div>
+    <div class="ticks" id="ticks" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+    <div class="vig"></div><div class="grain"></div>
+  </div>
+</section>
+
+<!-- ================= PHILOSOPHY ================= -->
+<section class="philo" id="philo" aria-label="Philosophy">
+  <div class="pin"><div class="dotfield"></div>
+    <p id="philoText">Every candidate has potential. Every decision deserves an explanation.</p>
+  </div>
+</section>
+
+<!-- ================= THREE PILLARS ================= -->
+<section class="pillars" id="features">
+  <div class="wrap">
+    <div class="p-head rv">
+      <div><span class="eyebrow mono">What HRH looks at</span><h2 class="h2">Two parts.<br>Both explained.</h2></div>
+      <p class="sub">Technical suitability comes from the resume. Personality–role fit comes from a short questionnaire. HRH keeps them separate and shows why each score is what it is.</p>
+    </div>
+    <div class="pgrid">
+      <article class="pcard rv">
+        <div class="vis"><img class="pimg" src="app/static/img/landing/pillar_resume.webp?v=1" alt="Resume and technical match of a candidate: score, sub-scores, matched and missing skills (demo data)" loading="lazy" decoding="async"></div>
+        <div class="txt"><span class="num mono">01 · Resume</span><h3>Resume</h3><p>Skills, experience and an ML field-fit score.</p></div>
+      </article>
+      <article class="pcard rv">
+        <div class="vis"><img class="pimg" src="app/static/img/landing/pillar_personality.webp?v=1" alt="Personality and role fit: Big Five percentiles against the role targets (demo data)" loading="lazy" decoding="async"></div>
+        <div class="txt"><span class="num mono">02 · Personality</span><h3>Personality</h3><p>A 50-statement Big Five questionnaire.</p></div>
+      </article>
+      <article class="pcard rv">
+        <div class="vis"><img class="pimg" src="app/static/img/landing/pillar_explained.webp?v=1" alt="Overall recommendation: each part's weighted contribution and the plain-language reasons (demo data)" loading="lazy" decoding="async"></div>
+        <div class="txt"><span class="num mono">03 · Explained</span><h3>Explained</h3><p>Every score shows the reasons behind it.</p></div>
+      </article>
+    </div>
+    <div class="dims rv"><span>Skills</span><span>Experience</span><span>Personality</span><span>Job requirements</span><span>Explainable recommendation</span></div>
+  </div>
+</section>
+
+<!-- ================= EVIDENCE ================= -->
+<section class="evidence" id="evidence">
+  <div class="wrap">
+    <span class="eyebrow mono rv">Evidence</span>
+    <h2 class="h2 rv">Trained on real IT careers, not templates.</h2>
+    <div class="stats">
+      <div class="stat rv"><span class="k">Real CV–job training pairs the model learned from</span><span class="n" data-count="48000">48,000</span></div>
+      <div class="stat rv"><span class="k">IT skills recognised, including alternative names (e.g. “k8s” → Kubernetes)</span><span class="n" data-count="344">344</span></div>
+      <div class="stat rv"><span class="k">How often a matching candidate is ranked above a non-matching one</span><span class="n" data-count="91" data-suffix=" %">91 %</span></div>
+      <div class="stat rv"><span class="k">Cleaned questionnaire answers behind every personality percentile</span><span class="n" data-count="598036">598,036</span></div>
+    </div>
+    <div class="fine">
+      <div class="rv"><b>0.911 ROC-AUC</b>Tuned XGBoost (0.833 macro-F1) on candidates and jobs it had never seen. Keyword matching scores 0.731, TF-IDF 0.747.</div>
+      <div class="rv"><b>78,267 CVs · 47,129 jobs</b>Real, anonymised IT CVs and job postings after cleaning (Djinni recruitment dataset, 2020–2023).</div>
+      <div class="rv"><b>α 0.80–0.90</b>Reliability of each Big Five trait scale. Technical bands agree with an HR rubric 86.6 % of the time.</div>
+    </div>
+  </div>
+  <div class="skills-strip" aria-label="Examples of recognised skills">
+    <div class="srow2" id="sr1"></div>
+    <div class="srow2" id="sr2"></div>
+  </div>
+  <div class="wrap"><p class="strip-note mono">A few of the 344 skills HRH recognises</p></div>
+</section>
+
+<!-- ================= INSIDE THE WORKSPACE ================= -->
+<section class="work" id="platform">
+  <div class="pin">
+    <div class="wrap top">
+      <div><span class="eyebrow mono">Inside the workspace</span><h2 class="h2" style="margin-top:14px">Every screen shows its reasons.</h2></div>
+      <div class="feat"><span>Shareable questionnaire links</span><span>Multi-company HR workspaces</span><span>Excel import</span><span>Paper trail on every status change</span></div>
+    </div>
+    <div class="track" id="track">
+
+      <div class="shot"><div class="frame"><img src="app/static/img/landing/ui_dashboard.webp?v=2" alt="HRH dashboard: open positions, applicants, candidates waiting for HR, applicants over time and the distribution by band (demo data)" width="2160" height="1350" loading="lazy" decoding="async"></div>
+        <div class="cap"><h3>HR dashboard</h3><p>Open positions, applicants by band and the tasks waiting for HR.</p></div></div>
+
+      <div class="shot"><div class="frame"><img src="app/static/img/landing/ui_ranking.webp?v=2" alt="Rankings and results for a Junior Python Developer position, with bands and score breakdowns (demo data)" width="2160" height="1350" loading="lazy" decoding="async"></div>
+        <div class="cap"><h3>Candidate ranking</h3><p>One ranked list per position, best first, with decided candidates kept on their own tab.</p></div></div>
+
+      <div class="shot"><div class="frame"><img src="app/static/img/landing/ui_profile.webp?v=2" alt="Candidate evaluation, Resume and technical tab: technical score, matched and missing skills (demo data)" width="2160" height="1350" loading="lazy" decoding="async"></div>
+        <div class="cap"><h3>Resume analysis</h3><p>Matched and missing skills, experience fit and the factors that moved the model.</p></div></div>
+
+      <div class="shot"><div class="frame"><img src="app/static/img/landing/ui_overall.webp?v=2" alt="Candidate evaluation, Overall recommendation tab: weighted contributions and a plain-language summary (demo data)" width="2160" height="1350" loading="lazy" decoding="async"></div>
+        <div class="cap"><h3>Explainable recommendation</h3><p>The overall score, how much each part contributed, and a plain-language summary. Trait comparison and interview questions are one tab away.</p></div></div>
+
+    </div>
+  </div>
+</section>
+
+<!-- ================= WHY HRH ================= -->
+<section class="why" id="why">
+  <div class="wrap">
+    <span class="eyebrow mono rv">Why HRH</span>
+    <h2 class="h2 rv">AI supports the decision. Humans make the decision.</h2>
+    <div class="princ">
+      <div class="pr rv"><span class="ic">01</span><div><h3>Recommendations, never rejections</h3><p>HRH ranks and explains. Every shortlist, hire or rejection is made and recorded by a person.</p></div></div>
+      <div class="pr rv"><span class="ic">≤40%</span><div><h3>Personality stays secondary</h3><p>It counts for 40 % at most, unreliable answers are excluded, and gaps become interview topics.</p></div></div>
+      <div class="pr rv"><span class="ic">03</span><div><h3>A paper trail for every decision</h3><p>Every status change keeps the scores and the reason behind it.</p></div></div>
+    </div>
+    <div class="trust mono rv"><span>No LLMs or pretrained language models</span><span>No age, gender or nationality used</span><span>Personality never filters anyone out</span></div>
+  </div>
+</section>
+
+<!-- ================= FINAL CTA ================= -->
+<section class="final">
+  <div class="wrap">
+    <span class="eyebrow mono rv">Get started</span>
+    <h2 class="h2 rv">Build a more informed recruitment process.</h2>
+    <p class="sub rv">Bring candidate information, suitability insights and transparent recommendations into one platform.</p>
+    <div class="btns rv"><a class="pill cta" href="signup">Create an HR Account</a><a class="pill" href="login">Login</a></div>
+    <a class="cand rv" href="questionnaire">Candidate? Open your personality questionnaire →</a>
+  </div>
+</section>
+
+<!-- ================= FOOTER ================= -->
+<footer class="foot">
+  <canvas id="footDots" aria-hidden="true"></canvas><div class="fade"></div>
+  <div class="wrap">
+    <div class="fcols">
+      <div><h4>Latest update</h4><p class="upd"><b>2026.11.03</b> · Multi-company HR workspaces and Excel import are now available.</p></div>
+      <div><h4>Product</h4><a href="#features">Features</a><a href="#film">How it works</a><a href="#platform">Preview</a><a href="#why">Why HRH</a></div>
+      <div><h4>Account</h4><a href="login">Login</a><a href="signup">Create an HR Account</a></div>
+      <div><h4>Candidates</h4><a href="questionnaire">Personality questionnaire</a></div>
+    </div>
+  </div>
+  <div class="giant" aria-hidden="true">HRH</div>
+  <div class="wrap legal">
+    <span>© 2026 HRH, HR Helper — Final year project prototype, Asia Pacific University. Built by Ooi Dun Tzi.</span>
+    <span>Data: Djinni (MIT), IPIP (public domain), O*NET 31.0 (CC BY 4.0). Photographs generated for this project.</span>
+  </div>
+</footer>
+
+</main>

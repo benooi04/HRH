@@ -1,0 +1,345 @@
+skill,category,aliases,source,onet_example,onet_occupations,hot_technology,jobs_count,cvs_count
+(IIS),Transaction server software,iis|internet information services iis|microsoft internet information services|microsoft internet information services iis,O*NET 31.0 Software Skills,Microsoft Internet Information Services (IIS),15-1252.00;15-1253.00;15-1254.00;15-1299.08,,224,219
+.NET,Development environment software,.net|.net core|.net framework|dotnet,O*NET 31.0 Software Skills,Microsoft .NET Framework,15-1252.00;15-1253.00;15-1254.00;15-1299.08,Y,1776,1085
+A/B testing,Data science,a b testing|a b tests|ab testing,Curated from Djinni job descriptions,,,,298,358
+ADO.NET,Data base user interface and query software,ado.net,O*NET 31.0 Software Skills,ADO.NET,15-1252.00;15-1253.00,,7,26
+AIX,Operating system software,aix|ibm aix,O*NET 31.0 Software Skills,IBM AIX,15-1252.00;15-1253.00;15-1299.08,,13,27
+AJAX,Web platform development software,ajax,O*NET 31.0 Software Skills,AJAX,15-1252.00;15-1253.00;15-1254.00;15-1299.08,Y,571,2044
+API testing,Testing practice,api testing|api tests,Curated from Djinni job descriptions,,,,2656,6754
+ASP,Web platform development software,active server pages asp|asp|microsoft active server pages|microsoft active server pages asp,O*NET 31.0 Software Skills,Microsoft Active Server Pages ASP,15-1252.00;15-1253.00;15-1254.00;15-1299.08,Y,54,67
+ASP.NET,Web platform development software,asp.net,O*NET 31.0 Software Skills,Microsoft ASP.NET,15-1252.00;15-1253.00;15-1254.00;15-1299.08,Y,311,396
+AWK,Development environment software,awk,O*NET 31.0 Software Skills,AWK,15-1252.00;15-1253.00,,25,28
+AWS,Data base user interface and query software,amazon web services|aws,O*NET 31.0 Software Skills,Amazon Web Services AWS software,15-1252.00;15-1253.00;15-1254.00;15-1299.08;15-2051.00,Y,12056,5605
+AWS CloudFormation,Cloud-based management software,cloudformation,O*NET 31.0 Software Skills,Amazon Web Services AWS CloudFormation,15-1252.00;15-1253.00;15-1254.00;15-1299.08,Y,951,307
+AWS Lambda,DevOps tool,aws lambda|lambda functions,Curated from Djinni job descriptions,,,,440,354
+ActionScript,Development environment software,actionscript|adobe actionscript,O*NET 31.0 Software Skills,Adobe ActionScript,15-1252.00;15-1253.00;15-1254.00;15-1299.08,,9,42
+Active Directory,Internet directory services software,active directory,O*NET 31.0 Software Skills,Microsoft Active Directory,15-1252.00;15-1299.08,Y,237,230
+Ada,Development environment software,ada,O*NET 31.0 Software Skills,Ada,15-1252.00;15-1253.00,,19,37
+Agile,Methodology,agile,Curated from Djinni job descriptions,,,,12273,8886
+Airflow,Procedure management software,airflow|apache airflow,O*NET 31.0 Software Skills,Apache Airflow,15-1252.00;15-1299.08;15-2051.00,Y,658,259
+Airtable,Data base user interface and query software,airtable,O*NET 31.0 Software Skills,Airtable,15-1252.00;15-1253.00;15-1254.00,,21,41
+Algorithms and data structures,Concept,algorithms|data structures,Curated from Djinni job descriptions,,,,2706,1729
+Allure,Testing tool,allure,Curated from Djinni job descriptions,,,,296,848
+Amazon EC2,Data base user interface and query software,amazon ec2|aws ec2|ec2,O*NET 31.0 Software Skills,Amazon Elastic Compute Cloud EC2,15-1252.00;15-1253.00;15-1254.00;15-1299.08;15-2051.00,Y,1410,1087
+Amazon S3,Storage networking software,amazon s3|aws s3|s3,O*NET 31.0 Software Skills,Amazon Simple Storage Service S3,15-1252.00;15-1253.00;15-1254.00;15-1299.08;15-2051.00,,1787,1337
+Android,Operating system software,android,O*NET 31.0 Software Skills,Google Android,15-1252.00;15-1253.00;15-1254.00,Y,2724,6427
+Angular,Web platform development software,angular|angular.js|angularjs,O*NET 31.0 Software Skills,Google Angular,15-1252.00;15-1253.00;15-1254.00;15-1299.08,Y,5994,6716
+Ansible,Expert system software,ansible,O*NET 31.0 Software Skills,Ansible software; Red Hat Ansible Engine,15-1252.00;15-1253.00;15-1254.00;15-1299.08,Y,3057,1768
+Appium,Program testing software,appium,O*NET 31.0 Software Skills,Appium,15-1253.00,,833,921
+Argo CD,DevOps tool,argo cd|argocd,Curated from Djinni job descriptions,,,,289,216
+Avro,Information retrieval or search software,apache avro|avro,O*NET 31.0 Software Skills,Apache Avro,15-1252.00;15-1253.00,,27,3
+Azure,Development environment software,azure|microsoft azure,O*NET 31.0 Software Skills,Microsoft Azure software,15-1252.00;15-1253.00;15-1254.00;15-1299.08;15-2051.00,Y,4931,1975
+Azure DevOps,Development environment software,azure devops,O*NET 31.0 Software Skills,Microsoft Azure DevOps Services,15-1252.00;15-1253.00,,1335,976
+BDD,Methodology,bdd|behavior driven development,Curated from Djinni job descriptions,,,,1140,878
+BGP,Switch or router software,bgp,O*NET 31.0 Software Skills,Border Gateway Protocol BGP,15-1252.00;15-1299.08,Y,47,42
+Babel,Tool,babel,Curated from Djinni job descriptions,,,,638,396
+Backbone.js,Web platform development software,backbone.js,O*NET 31.0 Software Skills,Backbone.js,15-1252.00;15-1253.00;15-1254.00;15-1299.08,,72,156
+Bamboo,Enterprise application integration software,atlassian bamboo|bamboo,O*NET 31.0 Software Skills,Atlassian Bamboo,15-1252.00;15-1253.00;15-1254.00;15-1299.08,,349,285
+Basecamp,Project management software,basecamp,O*NET 31.0 Software Skills,Basecamp,15-1299.08,,10,86
+Bash,Operating system software,bash,O*NET 31.0 Software Skills,Bash,15-1252.00;15-1253.00;15-1254.00;15-1299.08;15-2051.00,Y,3501,2264
+BigQuery,Data base user interface and query software,bigquery,O*NET 31.0 Software Skills,BigQuery,15-2051.00,,327,171
+Bitbucket,Application server software,bitbucket,O*NET 31.0 Software Skills,Atlassian Bitbucket,15-1252.00;15-1253.00;15-1254.00;15-1299.08,Y,1354,1568
+Bootstrap,Web platform development software,bootstrap,O*NET 31.0 Software Skills,Bootstrap,15-1252.00;15-1254.00,Y,1264,5273
+Bug reports,Testing practice,bug report|bug reporting|bug reports|bug tracking,Curated from Djinni job descriptions,,,,2946,13810
+Bugzilla,Program testing software,bugzilla,O*NET 31.0 Software Skills,Bugzilla,15-1253.00,,35,399
+C#,Object or component oriented development software,c#,O*NET 31.0 Software Skills,C#,15-1252.00;15-1253.00;15-1254.00;15-1299.08;15-2051.00,Y,2094,2448
+C++,Object or component oriented development software,c++,O*NET 31.0 Software Skills,C++,15-1252.00;15-1253.00;15-1254.00;15-1299.08;15-2051.00,Y,1042,1502
+CI/CD,DevOps practice,ci cd|cicd|continuous delivery|continuous deployment|continuous integration,Curated from Djinni job descriptions,,,,12278,5139
+CSS,Web platform development software,css|css3,O*NET 31.0 Software Skills,Cascading style sheets CSS,15-1252.00;15-1253.00;15-1254.00;15-1299.08,Y,10949,22709
+Cassandra,Data base management system software,cassandra,O*NET 31.0 Software Skills,Apache Cassandra,15-1252.00;15-1253.00;15-1254.00;15-1299.08;15-2051.00,Y,519,217
+CatBoost,Data science,catboost,Curated from Djinni job descriptions,,,,14,44
+Celery,Framework,celery,Curated from Djinni job descriptions,,,,556,1081
+Charles Proxy,Testing tool,charles proxy,Curated from Djinni job descriptions,,,,55,401
+ChatGPT,Development environment software,chat gpt|chatgpt,O*NET 31.0 Software Skills,OpenAI ChatGPT,15-1252.00;15-2051.00,,42,101
+Checklists,Testing practice,check lists|checklist|checklists,Curated from Djinni job descriptions,,,,1846,9280
+Chef,Configuration management software,chef,O*NET 31.0 Software Skills,Chef,15-1252.00;15-1253.00;15-1254.00;15-1299.08,Y,935,222
+Chrome DevTools,Testing tool,chrome devtools|dev tools|devtools,Curated from Djinni job descriptions,,,,664,4019
+Clean code,Concept,clean code,Curated from Djinni job descriptions,,,,692,368
+Cloud computing,Concept,cloud computing|cloud platforms|cloud services,Curated from Djinni job descriptions,,,,2298,649
+CloudWatch,DevOps tool,cloudwatch,Curated from Djinni job descriptions,,,,703,397
+Code review,Practice,code review|code reviews,Curated from Djinni job descriptions,,,,4057,2975
+Computer vision,Data science,computer vision|cv models,Curated from Djinni job descriptions,,,,532,771
+Confluence,Project management software,confluence,O*NET 31.0 Software Skills,Atlassian Confluence,15-1252.00;15-1253.00;15-1254.00;15-1299.08;15-2051.00,Y,2051,3798
+Containerization,DevOps practice,container orchestration|containerization|containers,Curated from Djinni job descriptions,,,,2912,1087
+Cross-browser compatibility,Concept,cross browser,Curated from Djinni job descriptions,,,,1699,3744
+Cucumber,Testing tool,cucumber|gherkin,Curated from Djinni job descriptions,,,,1024,1279
+Cypress,Testing tool,cypress,Curated from Djinni job descriptions,,,,1531,1832
+D3.js,Framework,d3|d3.js,Curated from Djinni job descriptions,,,,357,356
+DB2,Data base user interface and query software,db2|ibm db2,O*NET 31.0 Software Skills,IBM DB2,15-1252.00;15-1253.00;15-1299.08,Y,42,68
+Data Pipeline,Data base management system software,amazon data pipeline|data pipeline,O*NET 31.0 Software Skills,Amazon Data Pipeline,15-1253.00,,211,51
+Data mining,Data science,data mining,Curated from Djinni job descriptions,,,,240,220
+Data visualization,Data science,data visualisation|data visualization,Curated from Djinni job descriptions,,,,532,551
+Databricks,Data science,databricks,Curated from Djinni job descriptions,,,,270,89
+Debugging,Practice,debugging,Curated from Djinni job descriptions,,,,2426,1483
+Deep learning,Data science,deep learning|neural network|neural networks,Curated from Djinni job descriptions,,,,878,1085
+Delphi,Object or component oriented development software,delphi|embarcadero delphi,O*NET 31.0 Software Skills,Embarcadero Delphi,15-1252.00;15-1253.00,,13,135
+Design patterns,Concept,design patterns,Curated from Djinni job descriptions,,,,2261,676
+Django,Web platform development software,django,O*NET 31.0 Software Skills,Django,15-1252.00;15-1253.00;15-1254.00;15-1299.08,Y,2310,4601
+Django REST Framework,Framework,django rest framework|drf,Curated from Djinni job descriptions,,,,383,1393
+Docker,Application server software,docker,O*NET 31.0 Software Skills,Docker,15-1252.00;15-1253.00;15-1254.00;15-1299.08;15-2051.00,Y,10034,6724
+Docker Compose,DevOps tool,docker compose,Curated from Djinni job descriptions,,,,530,795
+Dropbox,Cloud-based data access and sharing software,dropbox,O*NET 31.0 Software Skills,Dropbox,15-1252.00;15-1253.00;15-1254.00;15-1299.08,,47,41
+Drupal,Web platform development software,drupal,O*NET 31.0 Software Skills,Drupal,15-1252.00;15-1253.00;15-1254.00;15-1299.08,,157,325
+DynamoDB,Data base management system software,dynamodb,O*NET 31.0 Software Skills,Amazon DynamoDB,15-1252.00;15-1253.00;15-1254.00;15-1299.08,Y,678,403
+E2E testing,Testing practice,e2e|e2e testing|end to end testing,Curated from Djinni job descriptions,,,,1402,1682
+ELK Stack,DevOps tool,elk|elk stack|kibana|logstash,Curated from Djinni job descriptions,,,,1771,1496
+ESLint,Tool,eslint,Curated from Djinni job descriptions,,,,241,505
+ETL,Data science,elt|etl,Curated from Djinni job descriptions,,,,981,570
+Eclipse,Development environment software,eclipse,O*NET 31.0 Software Skills,Eclipse IDE,15-1252.00;15-1253.00;15-1254.00;15-1299.08,Y,74,310
+Elasticsearch,Data base management system software,elastic search|elasticsearch,O*NET 31.0 Software Skills,Elasticsearch,15-1252.00;15-1253.00;15-1254.00;15-1299.08;15-2051.00,Y,1712,866
+Excel,Spreadsheet software,advanced excel|excel spreadsheets|microsoft excel|ms excel,O*NET 31.0 Software Skills,Microsoft Excel,15-1252.00;15-1253.00;15-1254.00;15-1299.08;15-2051.00,Y,51,217
+Exploratory testing,Testing practice,exploratory testing,Curated from Djinni job descriptions,,,,337,1069
+Express.js,Framework,express.js|expressjs,Curated from Djinni job descriptions,,,,314,1342
+Ext JS,Web platform development software,ext js|extjs,O*NET 31.0 Software Skills,Ext JS,15-1252.00;15-1253.00;15-1254.00;15-1299.08,,60,128
+FastAPI,Framework,fast api|fastapi,Curated from Djinni job descriptions,,,,573,1059
+Figma,Graphical user interface development software,figma,O*NET 31.0 Software Skills,Figma,15-1252.00;15-1254.00,Y,819,3663
+Flask,Development environment software,flask,O*NET 31.0 Software Skills,Flask,15-2051.00,,1411,2277
+FlexBox,Web platform development software,flexbox,O*NET 31.0 Software Skills,FlexBox,15-1254.00,,200,610
+Functional testing,Testing practice,functional testing,Curated from Djinni job descriptions,,,,1356,4903
+Gatsby,Framework,gatsby,Curated from Djinni job descriptions,,,,123,234
+Git,File versioning software,git,O*NET 31.0 Software Skills,Git,15-1252.00;15-1253.00;15-1254.00;15-1299.08;15-2051.00,Y,12000,13631
+GitHub,Application server software,github,O*NET 31.0 Software Skills,GitHub,15-1252.00;15-1253.00;15-1254.00;15-1299.08;15-2051.00,Y,2276,5470
+GitHub Actions,DevOps tool,github actions,Curated from Djinni job descriptions,,,,724,674
+GitLab,Application server software,gitlab,O*NET 31.0 Software Skills,GitLab,15-1252.00;15-1253.00;15-1299.08,Y,2084,2504
+GitLab CI,DevOps tool,gitlab ci|gitlab ci cd,Curated from Djinni job descriptions,,,,1054,962
+Go,Development environment software,golang,O*NET 31.0 Software Skills,Go,15-1252.00;15-1253.00;15-1254.00;15-1299.08;15-2051.00,Y,730,449
+Google Analytics,Data mining software,google analytics,O*NET 31.0 Software Skills,Google Analytics,15-1252.00;15-1253.00;15-1254.00;15-1299.08,Y,240,420
+Google Cloud,Cloud-based management software,gcp|google cloud|google cloud platform,O*NET 31.0 Software Skills,Google Cloud software,15-1252.00;15-1254.00;15-1299.08;15-2051.00,,3754,1623
+Google Drive,Cloud-based data access and sharing software,google drive,O*NET 31.0 Software Skills,Google Drive,15-1252.00;15-1253.00;15-1254.00,,54,57
+Google Sheets,Spreadsheet software,google sheets,O*NET 31.0 Software Skills,Google Sheets,15-1252.00;15-1253.00,Y,28,192
+Gradle,Object or component oriented development software,gradle,O*NET 31.0 Software Skills,Gradle,15-1252.00,,497,402
+Grafana,Graphical user interface development software,grafana,O*NET 31.0 Software Skills,Grafana Labs Grafana Cloud,15-1252.00;15-1299.08,Y,1728,1313
+GraphQL,Data base user interface and query software,graphql,O*NET 31.0 Software Skills,GraphQL,15-1252.00;15-1254.00;15-1299.08,Y,2288,2684
+Groovy,Object or component oriented development software,apache groovy|groovy,O*NET 31.0 Software Skills,Apache Groovy,15-1252.00;15-1253.00;15-1254.00;15-1299.08,,712,434
+Gulp,Tool,gulp,Curated from Djinni job descriptions,,,,882,2346
+HBase,Data base management system software,hbase,O*NET 31.0 Software Skills,Apache HBase,15-1252.00;15-1253.00,,132,25
+HTML,Web platform development software,html|html5,O*NET 31.0 Software Skills,Hypertext markup language HTML,15-1252.00;15-1253.00;15-1254.00;15-1299.08,Y,10759,24131
+HTTP Server,Portal server software,apache http server|http server,O*NET 31.0 Software Skills,Apache HTTP Server,15-1252.00;15-1253.00;15-1254.00;15-1299.08,,15,24
+Hadoop,Data base management system software,hadoop,O*NET 31.0 Software Skills,Apache Hadoop,15-1252.00;15-1253.00;15-1254.00;15-1299.08;15-2051.00,Y,563,191
+Haskell,Development environment software,haskell,O*NET 31.0 Software Skills,Haskell,15-1252.00;15-1253.00,,26,36
+Helm,DevOps tool,helm,Curated from Djinni job descriptions,,,,1167,618
+Hibernate,Object oriented data base management software,hibernate,O*NET 31.0 Software Skills,Hibernate ORM,15-1252.00;15-1253.00;15-1254.00;15-1299.08,Y,131,158
+Hive,Data base user interface and query software,hive,O*NET 31.0 Software Skills,Apache Hive,15-1252.00;15-1253.00;15-1254.00;15-1299.08;15-2051.00,Y,276,80
+Hugging Face,Data science,hugging face|huggingface,Curated from Djinni job descriptions,,,,21,32
+ISTQB,Certification,istqb,Curated from Djinni job descriptions,,,,692,1513
+Infrastructure as Code,DevOps practice,iac|infrastructure as code,Curated from Djinni job descriptions,,,,1994,691
+IntelliJ IDEA,Development environment software,intellij|intellij idea,O*NET 31.0 Software Skills,JetBrains IntelliJ IDEA,15-1253.00,,128,747
+Istio,DevOps tool,istio,Curated from Djinni job descriptions,,,,212,90
+J2EE,Development environment software,j2ee|java 2 platform enterprise edition j2ee|oracle java 2 platform enterprise edition|oracle java 2 platform enterprise edition j2ee,O*NET 31.0 Software Skills,Oracle Java 2 Platform Enterprise Edition J2EE,15-1252.00;15-1253.00;15-1254.00;15-1299.08,Y,50,17
+JDBC,Data base user interface and query software,jdbc|oracle jdbc,O*NET 31.0 Software Skills,Oracle JDBC,15-1252.00;15-1253.00;15-1254.00;15-1299.08,,43,164
+JFrog Artifactory,Development environment software,jfrog artifactory,O*NET 31.0 Software Skills,JFrog Artifactory,15-1252.00,,37,25
+JMS,Object or component oriented development software,java message service jms|jms|oracle java message service|oracle java message service jms,O*NET 31.0 Software Skills,Oracle Java Message Service JMS,15-1252.00,,51,20
+JMeter,Object or component oriented development software,jmeter,O*NET 31.0 Software Skills,Apache JMeter,15-1253.00,,950,2663
+JPA,Object or component oriented development software,java persistence api|jpa,O*NET 31.0 Software Skills,Sun Microsystems Java Persistence API,15-1252.00,,34,49
+JSON,Web platform development software,json,O*NET 31.0 Software Skills,JavaScript Object Notation JSON,15-1252.00;15-1253.00;15-1254.00;15-1299.08;15-2051.00,Y,1782,2959
+JUnit,Program testing software,junit,O*NET 31.0 Software Skills,JUnit,15-1252.00;15-1253.00;15-1254.00;15-1299.08,Y,569,1037
+Java,Object or component oriented development software,java,O*NET 31.0 Software Skills,Oracle Java,15-1252.00;15-1253.00;15-1254.00;15-1299.08;15-2051.00,Y,6490,7223
+JavaScript,Web platform development software,ecmascript|es5|es6|es6+|javascript|js,O*NET 31.0 Software Skills,JavaScript,15-1252.00;15-1253.00;15-1254.00;15-1299.08;15-2051.00,Y,17852,26402
+Jekyll,Web platform development software,jekyll,O*NET 31.0 Software Skills,Jekyll,15-1254.00,,6,27
+Jenkins,Enterprise application integration software,jenkins,O*NET 31.0 Software Skills,Jenkins CI,15-1252.00;15-1253.00;15-1254.00;15-1299.08;15-2051.00,Y,6450,5636
+Jest,Program testing software,jest,O*NET 31.0 Software Skills,Jest,15-1254.00,,1939,2311
+Jira,Content workflow software,jira,O*NET 31.0 Software Skills,Atlassian JIRA,15-1252.00;15-1253.00;15-1254.00;15-1299.08;15-2051.00,Y,5971,16759
+Jupyter,Object or component oriented development software,jupyter|jupyter notebook,O*NET 31.0 Software Skills,Jupyter Notebook; Jupyter software,15-1252.00;15-1253.00;15-1254.00;15-1299.08;15-2051.00,,153,175
+Kafka,Development environment software,apache kafka|kafka,O*NET 31.0 Software Skills,Apache Kafka,15-1252.00;15-1253.00;15-1254.00;15-1299.08;15-2051.00,Y,1938,650
+Kanban,Methodology,kanban,Curated from Djinni job descriptions,,,,1453,3353
+Keras,Operating system software,keras,O*NET 31.0 Software Skills,Keras,15-2051.00,,286,428
+Kinesis,Data base management system software,amazon kinesis|kinesis,O*NET 31.0 Software Skills,Amazon Kinesis,15-1252.00;15-1253.00;15-1254.00,,216,30
+Kotlin,Development environment software,kotlin,O*NET 31.0 Software Skills,Kotlin,15-1252.00,,512,246
+Kubeflow,Analytical or scientific software,kubeflow,O*NET 31.0 Software Skills,Kubeflow,15-2051.00,,83,22
+Kubernetes,Application server software,k8s|kubernetes,O*NET 31.0 Software Skills,Kubernetes,15-1252.00;15-1254.00;15-1299.08;15-2051.00,Y,7764,2771
+LAMP Stack,Web platform development software,lamp stack,O*NET 31.0 Software Skills,LAMP Stack,15-1252.00;15-1253.00;15-1254.00;15-1299.08,,31,35
+LLM,Data science,large language model|large language models|llm|llms,Curated from Djinni job descriptions,,,,53,40
+LangChain,Data science,langchain,Curated from Djinni job descriptions,,,,20,22
+LightGBM,Data science,lightgbm,Curated from Djinni job descriptions,,,,25,60
+Linux,Operating system software,linux,O*NET 31.0 Software Skills,Linux,15-1252.00;15-1253.00;15-1254.00;15-1299.08;15-2051.00,Y,7212,5882
+Linux administration,DevOps practice,linux administration|system administration,Curated from Djinni job descriptions,,,,960,555
+LoadRunner,Program testing software,hewlett packard loadrunner|loadrunner,O*NET 31.0 Software Skills,Hewlett Packard LoadRunner,15-1252.00;15-1253.00;15-1254.00;15-1299.08,,78,54
+Logging and alerting,DevOps practice,alerting|logging,Curated from Djinni job descriptions,,,,1960,955
+Looker,Business intelligence and data analysis software,looker,O*NET 31.0 Software Skills,Google Looker Analytics,15-1252.00;15-2051.00,Y,124,36
+MATLAB,Analytical or scientific software,matlab,O*NET 31.0 Software Skills,The MathWorks MATLAB,15-1252.00;15-1253.00;15-1254.00;15-1299.08;15-2051.00,Y,97,158
+MLflow,Analytical or scientific software,mlflow,O*NET 31.0 Software Skills,Mlflow,15-2051.00,,60,37
+MS SQL Server,Data base user interface and query software,ms sql|ms sql server|mssql|sql server,O*NET 31.0 Software Skills,Microsoft SQL Server,15-1252.00;15-1253.00;15-1254.00;15-1299.08;15-2051.00,Y,1569,2536
+Machine learning,Data science,machine learning|ml,Curated from Djinni job descriptions,,,,3391,2843
+Manual testing,Testing practice,manual qa|manual testing,Curated from Djinni job descriptions,,,,3857,9311
+Material UI,Framework,material ui|mui,Curated from Djinni job descriptions,,,,618,2593
+Matplotlib,Data science,matplotlib,Curated from Djinni job descriptions,,,,131,528
+Maven,Development environment software,maven,O*NET 31.0 Software Skills,Apache Maven,15-1252.00;15-1253.00;15-1254.00;15-1299.08,Y,877,1282
+Microservices,Application server software,microservice|microservice architecture|microservices,O*NET 31.0 Software Skills,Microservices Architecture,15-1252.00;15-1254.00;15-1299.08,,4174,2176
+Microsoft Access,Data base user interface and query software,microsoft access,O*NET 31.0 Software Skills,Microsoft Access,15-1252.00;15-1253.00;15-1254.00;15-1299.08;15-2051.00,Y,1,20
+Microsoft Teams,Project management software,microsoft teams,O*NET 31.0 Software Skills,Microsoft Teams,15-1252.00;15-1253.00;15-1299.08,Y,40,65
+MobX,Framework,mobx,Curated from Djinni job descriptions,,,,731,974
+Mobile testing,Testing practice,mobile apps testing|mobile testing,Curated from Djinni job descriptions,,,,782,3238
+Mocha,Testing tool,mocha,Curated from Djinni job descriptions,,,,649,588
+MongoDB,Data base management system software,mongodb,O*NET 31.0 Software Skills,MongoDB,15-1252.00;15-1253.00;15-1254.00;15-1299.08;15-2051.00,Y,2866,5017
+Monitoring,DevOps practice,monitoring,Curated from Djinni job descriptions,,,,6148,3911
+Multithreading,Concept,concurrency|multithreading,Curated from Djinni job descriptions,,,,254,150
+MySQL,Data base user interface and query software,mysql,O*NET 31.0 Software Skills,MySQL,15-1252.00;15-1253.00;15-1254.00;15-1299.08,Y,3432,7423
+NLP,Data science,natural language processing|nlp,Curated from Djinni job descriptions,,,,623,882
+NUnit,Program testing software,nunit,O*NET 31.0 Software Skills,NUnit,15-1253.00,,221,346
+Nagios,Network monitoring software,nagios,O*NET 31.0 Software Skills,Nagios,15-1252.00;15-1253.00;15-1254.00;15-1299.08,,193,301
+Neo4j,Data base user interface and query software,neo4j,O*NET 31.0 Software Skills,Neo4j,15-2051.00,,90,72
+NestJS,Framework,nest.js|nestjs,Curated from Djinni job descriptions,,,,379,1175
+Networking,Concept,dns|http https|networking|tcp ip,Curated from Djinni job descriptions,,,,3710,2264
+Next.js,Framework,next.js|nextjs,Curated from Djinni job descriptions,,,,1073,3167
+Nginx,DevOps tool,nginx,Curated from Djinni job descriptions,,,,1189,1591
+NoSQL,Data base management system software,nosql,O*NET 31.0 Software Skills,NoSQL,15-1252.00;15-1253.00;15-1254.00;15-1299.08;15-2051.00,Y,2598,783
+Node.js,Web platform development software,node|node.js|nodejs,O*NET 31.0 Software Skills,Node.js,15-1252.00;15-1253.00;15-1254.00;15-1299.08,Y,6475,9854
+NumPy,Data base user interface and query software,numpy,O*NET 31.0 Software Skills,NumPy,15-2051.00,,506,885
+Nunjucks,Web platform development software,nunjucks,O*NET 31.0 Software Skills,Nunjucks,15-1254.00,,5,34
+Nuxt.js,Framework,nuxt|nuxt.js|nuxtjs,Curated from Djinni job descriptions,,,,329,1003
+OOP,Concept,object oriented programming|oop,Curated from Djinni job descriptions,,,,3110,2326
+ORM,Concept,orm,Curated from Djinni job descriptions,,,,379,463
+Objective-C,Object or component oriented development software,objective c,O*NET 31.0 Software Skills,Objective C,15-1252.00;15-1253.00;15-1254.00;15-1299.08,,135,74
+OpenCV,Data science,opencv,Curated from Djinni job descriptions,,,,185,383
+OpenShift,Application server software,openshift,O*NET 31.0 Software Skills,Red Hat OpenShift,15-1252.00;15-1253.00;15-1254.00;15-1299.08,Y,256,134
+Oracle Cloud,Cloud-based management software,oracle cloud,O*NET 31.0 Software Skills,Oracle Cloud software,15-1252.00;15-1299.08,Y,38,30
+Oracle Database,Data base management system software,oracle|oracle database|oracle db,O*NET 31.0 Software Skills,Oracle Database,15-1252.00;15-1253.00;15-1254.00;15-1299.08,Y,915,1469
+PHP,Web platform development software,php,O*NET 31.0 Software Skills,PHP,15-1252.00;15-1253.00;15-1254.00;15-1299.08,Y,1953,3893
+PL/SQL,Data base management system software,pl sql|plsql,O*NET 31.0 Software Skills,Oracle PL/SQL,15-1252.00;15-1253.00;15-1254.00;15-1299.08,Y,102,322
+Packer,DevOps tool,packer,Curated from Djinni job descriptions,,,,188,131
+Pascal,Development environment software,pascal,O*NET 31.0 Software Skills,Pascal,15-1252.00;15-1253.00,,8,83
+Performance testing,Testing practice,load testing|performance testing|stress testing,Curated from Djinni job descriptions,,,,1975,2446
+Perl,Object or component oriented development software,perl,O*NET 31.0 Software Skills,Perl,15-1252.00;15-1253.00;15-1254.00;15-1299.08;15-2051.00,Y,357,180
+PhantomJS,Web platform development software,phantomjs,O*NET 31.0 Software Skills,PhantomJS,15-1254.00,,28,37
+PhpStorm,Web platform development software,phpstorm,O*NET 31.0 Software Skills,JetBrains PhpStorm,15-1254.00,,17,120
+Playwright,Program testing software,playwright,O*NET 31.0 Software Skills,Microsoft Playwright,15-1253.00,,319,602
+Plotly,Data science,plotly,Curated from Djinni job descriptions,,,,96,137
+PostgreSQL,Object oriented data base management software,postgre|postgres|postgresql,O*NET 31.0 Software Skills,PostgreSQL,15-1252.00;15-1253.00;15-1254.00;15-1299.08;15-2051.00,Y,4912,5781
+Postman,Operating system software,postman,Curated from Djinni job descriptions + O*NET 31.0 Software Skills,Postman,15-1253.00,,2673,10829
+Power BI,Business intelligence and data analysis software,power bi|powerbi,O*NET 31.0 Software Skills,Microsoft Power BI,15-1252.00;15-2051.00,Y,346,331
+PowerShell,Development environment software,powershell,O*NET 31.0 Software Skills,Microsoft PowerShell,15-1252.00;15-1253.00;15-1254.00;15-1299.08,Y,1060,433
+Prometheus,Data base user interface and query software,prometheus,O*NET 31.0 Software Skills,Prometheus,15-1252.00;15-1299.08,Y,1804,1121
+PuTTY,Access software,putty,O*NET 31.0 Software Skills,PuTTY,15-1252.00;15-1253.00,,13,270
+Puppet,Configuration management software,puppet,O*NET 31.0 Software Skills,Puppet,15-1252.00;15-1253.00;15-1254.00;15-1299.08,Y,952,210
+PySpark,Data base user interface and query software,pyspark,O*NET 31.0 Software Skills,PySpark,15-2051.00,,233,126
+PyTorch,Data base user interface and query software,pytorch,O*NET 31.0 Software Skills,PyTorch,15-1252.00;15-2051.00,Y,635,425
+Pydantic,Framework,pydantic,Curated from Djinni job descriptions,,,,27,80
+Pytest,Testing tool,py.test|pytest,Curated from Djinni job descriptions,,,,700,1158
+Python,Object or component oriented development software,python,O*NET 31.0 Software Skills,Python,15-1252.00;15-1253.00;15-1254.00;15-1299.08;15-2051.00,Y,14412,12643
+QNX,Operating system software,qnx,O*NET 31.0 Software Skills,QNX,15-1252.00;15-1253.00,,25,7
+QlikView,Business intelligence and data analysis software,qlik tech qlikview|qlikview,O*NET 31.0 Software Skills,Qlik Tech QlikView,15-1252.00;15-1253.00;15-1254.00;15-1299.08;15-2051.00,,30,31
+R,Object or component oriented development software,r language|r programming|rstudio,O*NET 31.0 Software Skills,R,15-1252.00;15-1253.00;15-1254.00;15-1299.08;15-2051.00,Y,25,66
+REST API,Web platform development software,rest api|rest apis|restful|restful api,O*NET 31.0 Software Skills,RESTful API,15-1252.00;15-1253.00;15-1254.00;15-2051.00,,6785,7849
+REST Assured,Program testing software,rest assured,O*NET 31.0 Software Skills,REST Assured,15-1253.00,,335,665
+RHEL,Operating system software,red hat enterprise linux|rhel,O*NET 31.0 Software Skills,Red Hat Enterprise Linux,15-1252.00;15-1253.00;15-1254.00;15-1299.08,Y,154,141
+RabbitMQ,Object or component oriented development software,rabbitmq,O*NET 31.0 Software Skills,RabbitMQ,15-1252.00,,1130,879
+React,Web platform development software,react|react.js|reactjs,O*NET 31.0 Software Skills,React,15-1252.00;15-1253.00;15-1254.00;15-1299.08,Y,11849,20221
+React Hooks,Framework,hooks|react hooks,Curated from Djinni job descriptions,,,,975,1764
+React Native,Web platform development software,react native,O*NET 31.0 Software Skills,React Native,15-1252.00,,2234,3267
+Redis,Data base management system software,redis,O*NET 31.0 Software Skills,Redis,15-1252.00;15-1254.00;15-1299.08,Y,2293,2012
+Redshift,Data base user interface and query software,redshift,O*NET 31.0 Software Skills,Amazon Redshift,15-1252.00;15-1253.00;15-1254.00;15-1299.08;15-2051.00,Y,460,102
+Redux,Web platform development software,react redux|redux,O*NET 31.0 Software Skills,React Redux,15-1252.00;15-1254.00,,4463,10367
+Regression testing,Testing practice,regression testing|regression tests,Curated from Djinni job descriptions,,,,2048,5137
+RequireJS,Web platform development software,requirejs,O*NET 31.0 Software Skills,RequireJS,15-1254.00,,32,65
+Responsive design,Concept,adaptive layout|responsive design|responsive layout,Curated from Djinni job descriptions,,,,895,2867
+Ruby,Development environment software,ruby,O*NET 31.0 Software Skills,Ruby,15-1252.00;15-1253.00;15-1254.00;15-1299.08;15-2051.00,Y,980,602
+Ruby on Rails,Web platform development software,rails|ruby on rails,O*NET 31.0 Software Skills,Ruby on Rails,15-1252.00;15-1253.00;15-1254.00;15-1299.08,,340,368
+RxJS,Framework,rxjs,Curated from Djinni job descriptions,,,,1095,1318
+SAS,Analytical or scientific software,sas,O*NET 31.0 Software Skills,SAS,15-1252.00;15-1253.00;15-1254.00;15-1299.08;15-2051.00,Y,53,68
+SDLC,Concept,sdlc|stlc,Curated from Djinni job descriptions,,,,2391,3886
+SOLID,Concept,solid principles,Curated from Djinni job descriptions,,,,348,120
+SPA,Concept,single page application|single page applications|spa,Curated from Djinni job descriptions,,,,928,2055
+SPICE,Analytical or scientific software,simulation program with integrated circuit emphasis|simulation program with integrated circuit emphasis spice|spice,O*NET 31.0 Software Skills,Simulation program with integrated circuit emphasis SPICE,15-1252.00;15-1253.00,,25,10
+SPSS,Analytical or scientific software,spss,O*NET 31.0 Software Skills,IBM SPSS Statistics,15-1252.00;15-1253.00;15-1254.00;15-1299.08;15-2051.00,Y,20,50
+SQL,Data base user interface and query software,sql,O*NET 31.0 Software Skills,Structured query language SQL,15-1252.00;15-1253.00;15-1254.00;15-1299.08;15-2051.00,Y,8837,12480
+SQL Developer,Development environment software,oracle sql developer|sql developer,O*NET 31.0 Software Skills,Oracle SQL Developer,15-1252.00,Y,39,185
+SQLAlchemy,Framework,sqlalchemy,Curated from Djinni job descriptions,,,,373,630
+SSIS,Enterprise application integration software,microsoft sql server integration services|microsoft sql server integration services ssis|sql server integration services ssis|ssis,O*NET 31.0 Software Skills,Microsoft SQL Server Integration Services SSIS,15-1252.00;15-1253.00;15-1254.00;15-1299.08,Y,62,25
+SSO,Authentication server software,single sign on|sso,O*NET 31.0 Software Skills,Single sign-on SSO,15-1252.00,,211,141
+SSRS,Data base reporting software,microsoft sql server reporting services|microsoft sql server reporting services ssrs|sql server reporting services ssrs|ssrs,O*NET 31.0 Software Skills,Microsoft SQL Server Reporting Services SSRS,15-1252.00;15-1253.00;15-1254.00;15-1299.08,Y,45,26
+SVN,File versioning software,subversion|svn,O*NET 31.0 Software Skills,Apache Subversion SVN,15-1252.00;15-1253.00;15-1254.00;15-1299.08,Y,747,948
+SageMaker,Cloud-based management software,aws sagemaker|sagemaker,O*NET 31.0 Software Skills,Amazon Web Services AWS SageMaker,15-2051.00,,147,52
+Sass,Web platform development software,sass|scss,O*NET 31.0 Software Skills,Syntactically awesome style sheets SASS,15-1254.00,,3815,9893
+Scala,Object or component oriented development software,scala,O*NET 31.0 Software Skills,Scala,15-1252.00;15-1253.00;15-1254.00;15-1299.08;15-2051.00,Y,603,192
+SciPy,Object or component oriented development software,scipy,O*NET 31.0 Software Skills,SciPy,15-2051.00,,160,243
+Scrum,Methodology,scrum,Curated from Djinni job descriptions,,,,7148,10800
+Seaborn,Data science,seaborn,Curated from Djinni job descriptions,,,,49,231
+Selenide,Testing tool,selenide,Curated from Djinni job descriptions,,,,265,822
+Selenium,Program testing software,selenium|selenium webdriver|webdriver,O*NET 31.0 Software Skills,Selenium,15-1252.00;15-1253.00;15-1254.00;15-1299.08,Y,3809,6755
+Serverless,DevOps practice,serverless,Curated from Djinni job descriptions,,,,956,449
+ServiceNow,Data base user interface and query software,servicenow,O*NET 31.0 Software Skills,ServiceNow,15-1252.00;15-1299.08,Y,97,67
+SharePoint,Document management software,microsoft sharepoint|sharepoint,O*NET 31.0 Software Skills,Microsoft SharePoint,15-1252.00;15-1253.00;15-1254.00;15-1299.08,Y,112,172
+Shell scripting,Operating system software,shell|shell script|shell scripting|shell scripts|unix shell,O*NET 31.0 Software Skills,Shell script; UNIX Shell,15-1252.00;15-1253.00;15-1254.00;15-1299.08;15-2051.00,Y,1472,500
+Shiny,Object or component oriented development software,shiny,O*NET 31.0 Software Skills,Shiny,15-2051.00,,33,37
+Slack,Cloud-based data access and sharing software,slack,O*NET 31.0 Software Skills,Slack,15-1252.00;15-1253.00;15-1254.00;15-1299.08,Y,507,984
+Smoke testing,Testing practice,smoke testing|smoke tests,Curated from Djinni job descriptions,,,,249,1909
+Snowflake,Data mining software,snowflake,O*NET 31.0 Software Skills,Snowflake,15-1252.00;15-2051.00,Y,324,80
+Software as a service SaaS,Cloud-based data access and sharing software,software as a service saas,O*NET 31.0 Software Skills,Software as a service SaaS,15-1299.08,,57,4
+Solaris,Operating system software,oracle solaris|solaris,O*NET 31.0 Software Skills,Oracle Solaris,15-1252.00;15-1253.00;15-1254.00;15-1299.08,,17,41
+Solr,Data base management system software,apache solr|solr,O*NET 31.0 Software Skills,Apache Solr,15-1252.00;15-1253.00;15-1254.00;15-1299.08,,99,55
+SonarQube,Program testing software,sonarqube,O*NET 31.0 Software Skills,SonarQube,15-1252.00,,318,200
+Spark,Object or component oriented development software,apache spark|spark,O*NET 31.0 Software Skills,Apache Spark,15-1252.00;15-1253.00;15-1254.00;15-1299.08;15-2051.00,Y,1125,240
+Splunk,Cloud-based management software,splunk,O*NET 31.0 Software Skills,Splunk Enterprise,15-1252.00;15-1253.00;15-1254.00;15-1299.08;15-2051.00,Y,326,143
+Spring,Web platform development software,spring|spring framework,O*NET 31.0 Software Skills,Spring Framework,15-1252.00;15-1253.00;15-1254.00;15-1299.08,Y,560,561
+Spring Boot,Application server software,spring boot,O*NET 31.0 Software Skills,Spring Boot,15-1252.00;15-1253.00;15-1254.00;15-1299.08,Y,362,254
+Statistics,Data science,statistical analysis|statistical modeling|statistical modelling|statistics,Curated from Djinni job descriptions,,,,1045,1276
+Storybook,Tool,storybook,Curated from Djinni job descriptions,,,,351,659
+Svelte,Framework,svelte,Curated from Djinni job descriptions,,,,94,151
+Swagger,Tool,openapi|swagger,Curated from Djinni job descriptions,,,,856,2884
+Swift,Object or component oriented development software,swift,O*NET 31.0 Software Skills,Swift,15-1252.00;15-1253.00;15-1254.00;15-1299.08,Y,418,322
+T-SQL,Data base management system software,t sql|transact sql|tsql,O*NET 31.0 Software Skills,Microsoft transact-structural query language T-SQL; Transact-SQL,15-1252.00;15-1253.00;15-1254.00;15-1299.08,Y,137,127
+TDD,Methodology,tdd|test driven development,Curated from Djinni job descriptions,,,,1757,654
+TFS,Project management software,team foundation server|tfs,O*NET 31.0 Software Skills,Microsoft Team Foundation Server,15-1252.00;15-1253.00,Y,367,705
+Tableau,Business intelligence and data analysis software,tableau,O*NET 31.0 Software Skills,Tableau,15-1252.00;15-1253.00;15-1254.00;15-1299.08;15-2051.00,Y,419,331
+Tailwind CSS,Framework,tailwind|tailwind css|tailwindcss,Curated from Djinni job descriptions,,,,331,1706
+TeamCity,DevOps tool,teamcity,Curated from Djinni job descriptions,,,,1043,1018
+TensorFlow,Analytical or scientific software,tensorflow,O*NET 31.0 Software Skills,TensorFlow,15-1252.00;15-2051.00,Y,701,621
+Terraform,Configuration management software,terraform,O*NET 31.0 Software Skills,IBM Terraform,15-1252.00;15-1299.08,Y,4529,1913
+Test automation,Testing practice,automated testing|automated tests|automation testing|test automation,Curated from Djinni job descriptions,,,,7864,6973
+Test cases,Testing practice,test case|test cases,Curated from Djinni job descriptions,,,,7136,17167
+Test design,Testing practice,test design|test design techniques,Curated from Djinni job descriptions,,,,1691,4624
+Test documentation,Testing practice,test documentation|testing documentation,Curated from Djinni job descriptions,,,,3421,9649
+Test plan,Testing practice,test plan|test plans,Curated from Djinni job descriptions,,,,3887,6963
+TestComplete,Program testing software,smartbear software automatedqa testcomplete|testcomplete,O*NET 31.0 Software Skills,SmartBear Software AutomatedQA TestComplete,15-1253.00,,51,116
+TestNG,Program testing software,testng,O*NET 31.0 Software Skills,TestNG,15-1253.00,,644,1455
+TestRail,Testing tool,testrail,Curated from Djinni job descriptions,,,,1015,5473
+Three.js,Framework,three.js|threejs,Curated from Djinni job descriptions,,,,208,312
+Time series,Data science,forecasting|time series,Curated from Djinni job descriptions,,,,446,592
+Tomcat,Web platform development software,tomcat,O*NET 31.0 Software Skills,Apache Tomcat,15-1252.00;15-1253.00;15-1254.00;15-1299.08,Y,277,248
+Travis,Program testing software,travis,O*NET 31.0 Software Skills,Travis,15-1254.00,,175,117
+TypeScript,Object or component oriented development software,typescript,Curated from Djinni job descriptions + O*NET 31.0 Software Skills,TypeScript,15-1252.00;15-1254.00;15-1299.08,Y,8712,9623
+UI testing,Testing practice,gui testing|ui testing,Curated from Djinni job descriptions,,,,593,2067
+UML,Requirements analysis and system architecture software,uml,O*NET 31.0 Software Skills,Unified modeling language UML,15-1252.00;15-1253.00;15-1254.00;15-1299.08,,97,177
+UNIX,Operating system software,unix,O*NET 31.0 Software Skills,UNIX,15-1252.00;15-1253.00;15-1254.00;15-1299.08;15-2051.00,Y,1736,1103
+Ubuntu,Operating system software,ubuntu,O*NET 31.0 Software Skills,Ubuntu,15-1252.00;15-1253.00;15-1254.00;15-1299.08,,564,1479
+Unit testing,Testing practice,unit testing|unit tests,Curated from Djinni job descriptions,,,,3416,2203
+VBA,Development environment software,vba,O*NET 31.0 Software Skills,Microsoft Visual Basic for Applications VBA,15-1252.00;15-1253.00;15-1254.00;15-1299.08,Y,11,137
+VMware,Application server software,esx|esxi|vmware,O*NET 31.0 Software Skills,VMWare ESX Server; VMWare Workstation; VMware,15-1252.00;15-1253.00;15-1299.08,,529,1187
+VPN,Network security and virtual private network VPN equipment software,vpn,O*NET 31.0 Software Skills,Virtual private networking VPN software,15-1252.00;15-1253.00;15-1299.08,,450,458
+Vagrant,Web platform development software,vagrant,O*NET 31.0 Software Skills,HashiCorp Vagrant,15-1254.00,,120,315
+Version control,File versioning software,vcs|version control,O*NET 31.0 Software Skills,Version control software,15-1252.00;15-1253.00,,3374,2548
+Virtualization,DevOps practice,virtualisation|virtualization,Curated from Djinni job descriptions,,,,965,919
+Visio,Process mapping and design software,microsoft visio|visio,O*NET 31.0 Software Skills,Microsoft Visio,15-1252.00;15-1253.00;15-1254.00;15-1299.08,Y,12,56
+Visual Basic,Development environment software,microsoft visual basic|visual basic,O*NET 31.0 Software Skills,Microsoft Visual Basic,15-1252.00;15-1253.00;15-1254.00;15-1299.08,Y,7,55
+Visual Studio,Development environment software,visual studio,O*NET 31.0 Software Skills,Microsoft Visual Studio,15-1252.00;15-1253.00;15-1254.00;15-1299.08,Y,232,963
+Vite,Tool,vite,Curated from Djinni job descriptions,,,,58,359
+Vue.js,Web platform development software,vue|vue.js|vuejs,O*NET 31.0 Software Skills,Vue.js,15-1252.00;15-1254.00,Y,3536,5184
+Watir,Program testing software,watir,O*NET 31.0 Software Skills,Watir,15-1253.00,,22,28
+Web scraping,Concept,scraping|scrapy|web scraping,Curated from Djinni job descriptions,,,,209,822
+Web testing,Testing practice,web app testing|web application testing|web applications testing|web testing,Curated from Djinni job descriptions,,,,1046,3038
+WebSockets,Concept,web sockets|websocket|websockets,Curated from Djinni job descriptions,,,,1162,1250
+WebSphere,Cloud-based management software,ibm websphere|websphere,O*NET 31.0 Software Skills,IBM WebSphere,15-1252.00;15-1253.00;15-1254.00;15-1299.08,,52,28
+WebdriverIO,Testing tool,wdio|webdriver io|webdriverio,Curated from Djinni job descriptions,,,,225,384
+WildFly,Application server software,red hat wildfly|wildfly,O*NET 31.0 Software Skills,Red Hat WildFly,15-1252.00;15-1253.00;15-1254.00;15-1299.08,,23,10
+Windows,Operating system software,windows,O*NET 31.0 Software Skills,Microsoft Windows,15-1252.00;15-1253.00;15-1254.00;15-1299.08,Y,1904,5104
+Windows Server,Operating system software,windows server,O*NET 31.0 Software Skills,Microsoft Windows Server,15-1252.00;15-1253.00;15-1254.00;15-1299.08,Y,247,426
+Wireshark,Network monitoring software,wireshark,O*NET 31.0 Software Skills,Wireshark,15-1252.00;15-1253.00;15-1254.00;15-1299.08,,124,256
+WordPress,Web page creation and editing software,wordpress,O*NET 31.0 Software Skills,WordPress,15-1252.00;15-1254.00,Y,686,2972
+XGBoost,Development environment software,xgboost,O*NET 31.0 Software Skills,XGBoost,15-2051.00,,65,161
+XML,Enterprise application integration software,xml,O*NET 31.0 Software Skills,Extensible markup language XML,15-1252.00;15-1253.00;15-1254.00;15-1299.08,Y,1126,2237
+XPath,Development environment software,xpath,O*NET 31.0 Software Skills,XML Path Language XPATH,15-1252.00;15-1253.00,,221,639
+Xcode,Development environment software,xcode,O*NET 31.0 Software Skills,Xcode,15-1252.00;15-1253.00,,355,700
+Zabbix,DevOps tool,zabbix,Curated from Djinni job descriptions,,,,500,803
+Zend Framework,Web platform development software,zend framework,O*NET 31.0 Software Skills,Zend Framework,15-1254.00,,6,26
+Zephyr,Testing tool,zephyr,Curated from Djinni job descriptions,,,,277,786
+aiohttp,Framework,aiohttp,Curated from Djinni job descriptions,,,,189,381
+asyncio,Framework,async io|asyncio,Curated from Djinni job descriptions,,,,226,348
+dbt,Data science,dbt,Curated from Djinni job descriptions,,,,63,16
+iOS,Operating system software,ios,O*NET 31.0 Software Skills,Apple iOS,15-1252.00,Y,2471,4930
+jQuery,Object or component oriented development software,jquery,O*NET 31.0 Software Skills,jQuery,15-1252.00;15-1253.00;15-1254.00;15-1299.08,Y,1448,4677
+macOS,Operating system software,mac os|macos|os x|osx,O*NET 31.0 Software Skills,Apple macOS,15-1252.00;15-1253.00;15-1254.00;15-1299.08,Y,489,1794
+npm,Tool,npm|yarn,Curated from Djinni job descriptions,,,,1393,1598
+pandas,Data base user interface and query software,pandas,O*NET 31.0 Software Skills,pandas,15-2051.00,,772,1179
+scikit-learn,Development environment software,scikit|scikit learn|sklearn,O*NET 31.0 Software Skills,Scikit-learn,15-2051.00,,419,670
+spaCy,Object or component oriented development software,spacy,O*NET 31.0 Software Skills,spaCy,15-2051.00,,66,109
+webpack,Web platform development software,webpack,O*NET 31.0 Software Skills,webpack,15-1254.00,,3047,3762
